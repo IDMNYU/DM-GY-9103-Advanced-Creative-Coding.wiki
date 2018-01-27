@@ -1,14 +1,17 @@
 Welcome to the DM-GY-9103-Advanced-Creative-Coding wiki!
 
-OpenFrameworks showcase from first lecture:
+OpenFrameworks showcase from Week 1:
 - [BookArt \- OpenFrameworks \- test 1](https://vimeo.com/5008269)
 - [Daito Manabe \- Flow](https://vimeo.com/184907195)
 - [Light Barrier \- Second Edition, 2015](https://vimeo.com/129862202)
 - [Sharing Faces](https://vimeo.com/96549043)
 - [OF Showreel](https://vimeo.com/74124094)
 - [The EyeWriter](https://www.youtube.com/watch?v=84H-xLrLvvk)
+- http://prostheticknowledge.tumblr.com/post/160548794236/machine-learning-artist-gene-kogan-demonstrates
 
-http://prostheticknowledge.tumblr.com/post/160548794236/machine-learning-artist-gene-kogan-demonstrates
+Visual Inspiration and Reference from Week 2:
+- [Sondra Perry's netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1\.0\.2](http://sondraperry.com/netherrrr-1-0-2)
+
 
 https://github.com/golanlevin/lectures/tree/master/lecture_expanded_body
 
