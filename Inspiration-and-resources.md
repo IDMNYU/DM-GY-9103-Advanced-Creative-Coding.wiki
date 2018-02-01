@@ -10,6 +10,11 @@ OpenFrameworks showcase from Week 1:
 - http://prostheticknowledge.tumblr.com/post/160548794236/machine-learning-artist-gene-kogan-demonstrates
 
 Visual Inspiration and Reference from Week 2:
+- Laure Prouvost https://www.youtube.com/watch?v=mhMctMBwsFk
+- Kurt Schwitters https://www.google.com/search?q=kurt+schwitters&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwiikteI5IXZAhUvq1kKHWaSC9YQiR4IlAE&biw=1440&bih=760&dpr=2
+- [Mark Bradford: Paper \| Art21 "Exclusive"](https://www.youtube.com/watch?v=aX9SVg6L5vA)
+- Sculptural collages of Isa Genzken
+- [P\.opular S\.ky \(section ish\) Ryan Trecartin](https://vimeo.com/8719269)
 - [Sondra Perry's netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1\.0\.2](http://sondraperry.com/netherrrr-1-0-2)
 - [Camille Henrot “Grosse Fatigue”](https://vimeo.com/86174818)
 
