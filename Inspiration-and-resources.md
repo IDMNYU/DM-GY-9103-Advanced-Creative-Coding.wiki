@@ -18,7 +18,8 @@ Visual Inspiration and Reference from Week 2:
 - [Sondra Perry's netherrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr 1\.0\.2](http://sondraperry.com/netherrrr-1-0-2)
 - [Camille Henrot “Grosse Fatigue”](https://vimeo.com/86174818)
 
-
+Visual Inspiration and Reference from Week 3:
+- [Exquisite Corpse](https://www.moma.org/learn/moma_learning/max-ernst-levade-the-fugitive)
 https://github.com/golanlevin/lectures/tree/master/lecture_expanded_body
 
 OpenCV
