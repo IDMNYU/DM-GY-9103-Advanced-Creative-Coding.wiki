@@ -16,6 +16,7 @@ Unfortunately, git lfs doesn't work out of the box with the Github Desktop clien
 
 # Having trouble remembering all the git commands and workflow? Try these tips/resources
 [Oh shit, git\!](http://ohshitgit.com/)
+
 [Great Youtube Tutorial](https://www.youtube.com/watch?v=r63f51ce84A)
 
 Quick cheat sheet (more advanced)
