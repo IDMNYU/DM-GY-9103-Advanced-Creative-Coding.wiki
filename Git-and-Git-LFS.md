@@ -14,7 +14,7 @@ Unfortunately, git lfs doesn't work out of the box with the Github Desktop clien
 2. After downloading and extracting installer, Open Github Desktop --> Repository --> Open in Command prompt
 3. Follow the commmand prompt installation instructions here: https://git-lfs.github.com/
 
-#Having trouble remembering all the git commands and workflow? Try these tips/resources
+# Having trouble remembering all the git commands and workflow? Try these tips/resources
 [Oh shit, git\!](http://ohshitgit.com/)
 
 Quick cheat sheet (more advanced)
