@@ -35,3 +35,14 @@ https://www.youtube.com/watch?v=8Bhq6BTUPv0
 
 OpenFrameworks Developer Series Studio for Creative Inquiry
 https://www.youtube.com/playlist?list=PLYtnHHMNhiwrcDIu7kEAdCkZ_XySsujT0
+
+References for Syphon/Spout/OSC
+* [Introduction to Connecting VDMX and Processing with Syphon and OSC](https://vdmx.vidvox.net/tutorials/vdmx-processing-syphon-osc-intro)
+* [Syphon for Open Frameworks](https://github.com/astellato/ofxSyphon)
+* [Connecting VDMX and Unity3D by Syphon](https://vdmx.vidvox.net/tutorials/connecting-vdmx-to-unity3d-by-syphon)
+* [Spout: Realtime video sharing framework for Windows](http://spout.zeal.co/) 
+* [Openframeworks addon for SpoutV2](https://github.com/Kj1/ofxSpout2) —> Windows users
+* [openFrameworks tutorial \- 033 ofxOsc input basics](https://www.youtube.com/watch?v=TczI-tSOIpY)
+* https://osculator.net/download/
+* [oscreplayer \- utility to replay OSC messages](https://github.com/markcerqueira/oscreplayer)
+
