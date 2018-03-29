@@ -54,3 +54,4 @@ References for Lasering, books, and export file formats
 * [Rune Madsen's Printing Code class](http://printingcode.runemadsen.com/)
 * [Ed Ruscha's Twentysix Gasoline Stations](https://www.moma.org/collection/works/146929?locale=en&page=1&with_images=true)
 * [Ed Ruscha's Various small fires](https://www.artgallery.nsw.gov.au/collection/works/428.2008.a-s/)
+* [Virginia Lee Montgomery's PARTICLE ACCELERATOR MEMORY MOBILE](https://vimeo.com/134038910)
