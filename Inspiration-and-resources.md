@@ -46,3 +46,6 @@ References for Syphon/Spout/OSC
 * https://osculator.net/download/
 * [oscreplayer \- utility to replay OSC messages](https://github.com/markcerqueira/oscreplayer)
 
+References for Lasering and export file formats
+* [https://github.com/DHaylock/ofxDxfExport](https://github.com/DHaylock/ofxDxfExport)
+* [https://github.com/YCAMInterlab/ofxEpilog](https://github.com/YCAMInterlab/ofxEpilog)
