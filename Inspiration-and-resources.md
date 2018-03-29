@@ -46,6 +46,11 @@ References for Syphon/Spout/OSC
 * https://osculator.net/download/
 * [oscreplayer \- utility to replay OSC messages](https://github.com/markcerqueira/oscreplayer)
 
-References for Lasering and export file formats
+References for Lasering, books, and export file formats
 * [https://github.com/DHaylock/ofxDxfExport](https://github.com/DHaylock/ofxDxfExport)
 * [https://github.com/YCAMInterlab/ofxEpilog](https://github.com/YCAMInterlab/ofxEpilog)
+* [http://soulellis.com/projects/library/](http://soulellis.com/projects/library/)
+* [Paul Soulellis's Search Compile Publish](http://soulellis.com/2013/05/search-compile-publish/)
+* [Rune Madsen's Printing Code class](http://printingcode.runemadsen.com/)
+* [Ed Ruscha's Twentysix Gasoline Stations](https://www.moma.org/collection/works/146929?locale=en&page=1&with_images=true)
+* [Ed Ruscha's Various small fires](https://www.artgallery.nsw.gov.au/collection/works/428.2008.a-s/)
