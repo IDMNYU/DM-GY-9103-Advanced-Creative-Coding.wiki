@@ -56,3 +56,4 @@ References for Lasering, books, and export file formats
 * [Ed Ruscha's Various small fires](https://www.artgallery.nsw.gov.au/collection/works/428.2008.a-s/)
 * [Virginia Lee Montgomery's PARTICLE ACCELERATOR MEMORY MOBILE](https://vimeo.com/134038910)
 * [Inkscape](https://inkscape.org/en/download/mac-os/)
+* [Tree of Codes by Jonathan Safran Foer](http://visual-editions.com/tree-of-codes)
