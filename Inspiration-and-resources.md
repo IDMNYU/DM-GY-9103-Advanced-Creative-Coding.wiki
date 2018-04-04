@@ -57,3 +57,9 @@ References for Lasering, books, and export file formats
 * [Virginia Lee Montgomery's PARTICLE ACCELERATOR MEMORY MOBILE](https://vimeo.com/134038910)
 * [Inkscape](https://inkscape.org/en/download/mac-os/)
 * [Tree of Codes by Jonathan Safran Foer](http://visual-editions.com/tree-of-codes)
+
+References for Shaders and GLSL
+* [The Book of Shaders](https://thebookofshaders.com/)
+* https://www.shadertoy.com/
+* [The Graphics Pipeline Illustrated](http://cdn.iopscience.com/images/1742-5468/2009/06/P06016/Full/1354202.jpg)
+* [The World of Shaders](https://goharsha.com/lwjgl-tutorial-series/world-of-shaders/)
