@@ -59,7 +59,7 @@ References for Lasering, books, and export file formats
 * [Tree of Codes by Jonathan Safran Foer](http://visual-editions.com/tree-of-codes)
 
 References for Shaders and GLSL
-* [Kevin's rules for working with shaders in OF] (https://gist.github.com/indefinit/266b3d0894f60e09210c2947c7e84984)
+* [Kevin's rules for working with shaders in OF](https://gist.github.com/indefinit/266b3d0894f60e09210c2947c7e84984)
 * [The Book of Shaders](https://thebookofshaders.com/)
 * https://www.shadertoy.com/
 * [The Graphics Pipeline Illustrated](http://cdn.iopscience.com/images/1742-5468/2009/06/P06016/Full/1354202.jpg)
