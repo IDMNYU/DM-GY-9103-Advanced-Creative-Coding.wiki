@@ -11,6 +11,16 @@ How to ssh into your rPi from Windows:
 Need to back up or restore your rPi image?
 * (https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
 
+Logging into enterprise wifi, you'll need a couple terminal commands:
+```
+#on your local computer
+#This terminal command generates a PW HASH
+echo -n 'YOUR_NYU_PASSWORD' | iconv -t utf-16LE | openssl md4
+
+#add this string to PiBakery
+echo "network={\n ssid=\"nyu\"\n proto=RSN\n key_mgmt=WPA-EAP\n pairwise=CCMP TKIP\n group=CCMP TKIP\n identity=\"YOUR_NETID\"\n password=hash:YOUR_PW_HASH\n phase1=\"peaplabel=0\"\n phase2=\"auth=MSCHAPV2\"\n }" << /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
 Want to work with a USB or flash drive storage?
 * (https://devtidbits.com/2013/03/21/using-usb-external-hard-disk-flash-drives-with-to-your-raspberry-pi/)
 
