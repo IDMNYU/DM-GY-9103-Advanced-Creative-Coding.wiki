@@ -4,6 +4,10 @@ Before you get started, these apps are invaluable setup utilities for the rPi
 * [Pi Bakery](http://www.pibakery.org/)
 * [PiFinder](https://github.com/adafruit/Adafruit-Pi-Finder)
 
+How to ssh into your rPi from Windows:
+* [download Putty via Chocolatey](https://chocolatey.org/packages/putty)
+* [How to SSH with Putty](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-6-using-ssh/ssh-under-windows)
+
 Need to back up or restore your rPi image?
 * (https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
 
