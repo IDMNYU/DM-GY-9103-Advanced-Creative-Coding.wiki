@@ -64,7 +64,3 @@ References for Shaders and GLSL
 * https://www.shadertoy.com/
 * [The Graphics Pipeline Illustrated](http://cdn.iopscience.com/images/1742-5468/2009/06/P06016/Full/1354202.jpg)
 * [The World of Shaders](https://goharsha.com/lwjgl-tutorial-series/world-of-shaders/)
-
-References for Raspberry Pi
-* [Pi Bakery](http://www.pibakery.org/)
-* [PiFinder](https://github.com/adafruit/Adafruit-Pi-Finder)
