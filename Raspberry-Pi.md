@@ -28,3 +28,4 @@ sudo shutdown -h now
 ```
 sudo apt-get install usbmount
 ```
+* [Assign a .local hostname to your pi so you don't need to ssh with its IP address](https://www.howtogeek.com/167190/how-and-why-to-assign-the-.local-domain-to-your-raspberry-pi/)
