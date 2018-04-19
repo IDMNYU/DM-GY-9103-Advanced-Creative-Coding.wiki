@@ -1,1 +1,30 @@
 # Helpful resources for working with Raspberry Pi and Openframeworks
+
+Before you get started, these apps are invaluable setup utilities for the rPi
+* [Pi Bakery](http://www.pibakery.org/)
+* [PiFinder](https://github.com/adafruit/Adafruit-Pi-Finder)
+
+Need to back up or restore your rPi image?
+* (https://thepihut.com/blogs/raspberry-pi-tutorials/17789160-backing-up-and-restoring-your-raspberry-pis-sd-card)
+
+Want to work with a USB or flash drive storage?
+* (https://devtidbits.com/2013/03/21/using-usb-external-hard-disk-flash-drives-with-to-your-raspberry-pi/)
+
+Helpful Linux terminal commands for working with the rPi:
+* Find all Pis on local network:
+```
+arp -na | grep -i b8:27:eb
+#All raspberry devices MAC addresses started with B8:27:EB
+```
+* Reboot your Pi
+```
+sudo reboot
+```
+* Shutdown the Pi before unplugging power
+```
+sudo shutdown -h now
+```
+* Automatically mount any usb drive
+```
+sudo apt-get install usbmount
+```
