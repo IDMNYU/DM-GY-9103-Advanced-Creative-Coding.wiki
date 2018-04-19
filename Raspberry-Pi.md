@@ -37,6 +37,7 @@ sudo apt-get install usbmount
 # OpenFrameworks
 * [Loading OF onto your raspberry pi](http://openframeworks.cc/setup/raspberrypi/raspberry-pi-getting-started-archlinux/)
 * [Using commandline system commands within OF](http://openframeworks.cc/learning/08_other/system/)
+* [OpenMax accelerated video player for openFrameworks on the Raspberry Pi](https://github.com/jvcleave/ofxOMXPlayer)
 * [Running OF on rPi with no monitor (Headless operation)](http://openframeworks.cc/documentation/application/ofAppNoWindow/)
 
 ```
