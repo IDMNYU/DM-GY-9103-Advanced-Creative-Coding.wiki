@@ -34,10 +34,12 @@ sudo apt-get install usbmount
 ```
 * [Assign a .local hostname to your pi so you don't need to ssh with its IP address](https://www.howtogeek.com/167190/how-and-why-to-assign-the-.local-domain-to-your-raspberry-pi/)
 
-OpenFrameworks
-[Using commandline system commands within OF](http://openframeworks.cc/learning/08_other/system/)
+# OpenFrameworks
+
+* [Using commandline system commands within OF](http://openframeworks.cc/learning/08_other/system/)
 Running OF on rPi with no monitor (Headless operation)
 * [ofAppNoWindow](http://openframeworks.cc/documentation/application/ofAppNoWindow/)
+
 ```
 // in main.cpp
 #include "ofAppNoWindow.h"
