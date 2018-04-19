@@ -37,8 +37,7 @@ sudo apt-get install usbmount
 # OpenFrameworks
 
 * [Using commandline system commands within OF](http://openframeworks.cc/learning/08_other/system/)
-Running OF on rPi with no monitor (Headless operation)
-* [ofAppNoWindow](http://openframeworks.cc/documentation/application/ofAppNoWindow/)
+* [Running OF on rPi with no monitor (Headless operation)](http://openframeworks.cc/documentation/application/ofAppNoWindow/)
 
 ```
 // in main.cpp
