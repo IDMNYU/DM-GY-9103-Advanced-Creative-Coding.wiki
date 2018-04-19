@@ -38,6 +38,9 @@ OpenFrameworks
 [Using commandline system commands within OF](http://openframeworks.cc/learning/08_other/system/)
 Running OF on rPi with no monitor (Headless operation)
 * [ofAppNoWindow](http://openframeworks.cc/documentation/application/ofAppNoWindow/)
-* ``` #include "ofAppNoWindow.h"
+```
+// in main.cpp
+#include "ofAppNoWindow.h"
 ofAppNoWindow window;
-ofSetupOpenGL(&window,1024,768,OF_WINDOW); ```
+ofSetupOpenGL(&window,1024,768,OF_WINDOW);
+```
