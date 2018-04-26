@@ -64,3 +64,10 @@ References for Shaders and GLSL
 * https://www.shadertoy.com/
 * [The Graphics Pipeline Illustrated](http://cdn.iopscience.com/images/1742-5468/2009/06/P06016/Full/1354202.jpg)
 * [The World of Shaders](https://goharsha.com/lwjgl-tutorial-series/world-of-shaders/)
+
+
+References for Bots and computer arts
+* [Before Siri and Alexa, there was ELIZA](https://www.youtube.com/watch?v=RMK9AphfLco)
+* [ALICE vs ELIZA](https://www.youtube.com/watch?v=6CNGu_77d28)
+* [AI vs\. AI\. Two chatbots talking to each other](https://www.youtube.com/watch?v=WnzlbyTZsQY)
+* [Cory Arcangel: Computer Art \| TateShots](https://www.youtube.com/watch?v=ucuiBDidLOI)
