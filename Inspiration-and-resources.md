@@ -72,3 +72,4 @@ References for Bots and computer arts
 * [AI vs\. AI\. Two chatbots talking to each other](https://www.youtube.com/watch?v=WnzlbyTZsQY)
 * [Cory Arcangel: Computer Art \| TateShots](https://www.youtube.com/watch?v=ucuiBDidLOI)
 * [Lil Miquela](https://www.instagram.com/lilmiquela/?hl=en)
+* [History of Chatbots](https://medium.com/@onlim_com/the-history-of-chatbots-2530dd3cdac5)
