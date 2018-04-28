@@ -71,3 +71,4 @@ References for Bots and computer arts
 * [ALICE vs ELIZA](https://www.youtube.com/watch?v=6CNGu_77d28)
 * [AI vs\. AI\. Two chatbots talking to each other](https://www.youtube.com/watch?v=WnzlbyTZsQY)
 * [Cory Arcangel: Computer Art \| TateShots](https://www.youtube.com/watch?v=ucuiBDidLOI)
+* [Lil Miquela](https://www.instagram.com/lilmiquela/?hl=en)
