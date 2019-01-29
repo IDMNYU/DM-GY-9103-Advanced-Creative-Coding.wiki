@@ -1,5 +1,18 @@
 Welcome to the DM-GY-9103-Advanced-Creative-Coding wiki!
 
+General resources from syllabus:
+- [ofBook The Unofficial OpenFrameworks Manual](http://openframeworks.cc/ofBook/chapters/foreword.html)
+- [Openframeworks Resources for Learning](https://github.com/openframeworks/openFrameworks/wiki/Resources-for-Learning)
+- [Programming Interactivity by Joshua Noble](http://shop.oreilly.com/product/0636920021735.do)
+- [Generative Design by Bohnacker, Hartmut](https://getit.library.nyu.edu/go/9438510)
+- (https://github.com/openframeworks/openFrameworks/wiki/Resources-for-Learning)
+- [P5 to OF cheat sheet](http://kylemcdonald.net/forof/processing-vs-of.html) (slightly old but still works for those coming from p5/processing)
+- [Chatbots and system speak](https://vimeo.com/267050735/9c06716060) (video)
+- [Bash scripting cheatsheet](https://devhints.io/bash)
+- [Windows Batch Scripting](https://en.wikibooks.org/wiki/Windows_Batch_Scripting)
+
+
+
 OpenFrameworks showcase from Week 1:
 - [BookArt \- OpenFrameworks \- test 1](https://vimeo.com/5008269)
 - [Daito Manabe \- Flow](https://vimeo.com/184907195)
