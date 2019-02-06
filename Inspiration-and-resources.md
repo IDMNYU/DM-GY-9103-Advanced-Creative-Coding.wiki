@@ -10,6 +10,7 @@ General resources from syllabus:
 - [Chatbots and system speak](https://vimeo.com/267050735/9c06716060) (video)
 - [Bash scripting cheatsheet](https://devhints.io/bash)
 - [Windows Batch Scripting](https://en.wikibooks.org/wiki/Windows_Batch_Scripting)
+- [Bash evaluations](https://www.tldp.org/LDP/abs/html/comparison-ops.html)
 
 
 
