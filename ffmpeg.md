@@ -8,7 +8,8 @@ In a terminal type the folowing:
 this will uninstall your current version of ffmpeg
 then re-install it using a special "tap":
 
-```brew tap justinmayer/tap
+```
+brew tap justinmayer/tap
 brew tap-pin justinmayer/tap
 brew install ffmpeg --with-aom --with-chromaprint --with-fdk-aac --with-libass --with-srt
 ```
