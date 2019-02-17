@@ -33,6 +33,6 @@ Having trouble getting your video to size properly? Unable to concatenate a bunc
 We first use the scale filter, then introduce the sar variable. We make sure that our sar (sample aspect ratio) is square. After scaling the video to its square pixel configuration, we then crop off any additional pixels to resize the video frame to exactly 320x240. 
 
 Here are some additional scaling, cropping, and aspect ratio resources:
-(https://ffmpeg.org/ffmpeg-filters.html#setdar_002c-setsar)
-(https://ffmpeg.org/ffmpeg-scaler.html)
-(https://superuser.com/questions/547296/resizing-videos-with-ffmpeg-avconv-to-fit-into-static-sized-player)
+- (https://ffmpeg.org/ffmpeg-filters.html#setdar_002c-setsar)
+- (https://ffmpeg.org/ffmpeg-scaler.html)
+- (https://superuser.com/questions/547296/resizing-videos-with-ffmpeg-avconv-to-fit-into-static-sized-player)
