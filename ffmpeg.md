@@ -24,3 +24,15 @@ and the ffmpeg command is:
 podnapisi.net
 Podnapisi.NET
 Search through our huge collection of subtitles.
+
+#Aspect ratio madness
+Having trouble getting your video to size properly? Unable to concatenate a bunch of videos together, but can't find the problem? Look no further than the pixel aspect ratio! In digital video, there are frame aspect ratio (commonly 16:9, 4:3, etc.) and pixel aspect ratio (square, or anamorphic pixels). Generally speaking, when using ffmpeg to program video editing, you'll want your pixel shapes to be square, not anamorphic. If you're using older video digitized from Television formatting in the US (NTSC), or UK/Europe (PAL) you'll likely encounter non-square pixels. Here is one ffmpeg filter to force your video to square pixels:
+```
+-vf "scale=360*sar:ih,setsar=1,crop=320:240"
+```
+We first use the scale filter, then introduce the sar variable. We make sure that our sar (sample aspect ratio) is square. After scaling the video to its square pixel configuration, we then crop off any additional pixels to resize the video frame to exactly 320x240. 
+
+Here are some additional scaling, cropping, and aspect ratio resources:
+(https://ffmpeg.org/ffmpeg-filters.html#setdar_002c-setsar)
+(https://ffmpeg.org/ffmpeg-scaler.html)
+(https://superuser.com/questions/547296/resizing-videos-with-ffmpeg-avconv-to-fit-into-static-sized-player)
