@@ -34,7 +34,9 @@ Visual Inspiration and Reference from Week 2:
 
 Visual Inspiration and Reference from Week 3:
 - [Exquisite Corpse](https://www.moma.org/learn/moma_learning/max-ernst-levade-the-fugitive)
-https://github.com/golanlevin/lectures/tree/master/lecture_expanded_body
+
+Motion studies
+- https://github.com/golanlevin/lectures/tree/master/lecture_expanded_body
 
 OpenCV
 - https://www.youtube.com/watch?v=6qDEoqK4n2w
