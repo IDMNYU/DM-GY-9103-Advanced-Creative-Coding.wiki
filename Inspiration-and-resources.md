@@ -45,6 +45,7 @@ OpenCV
 - https://www.youtube.com/watch?v=BNE1hAP6Qho
 - https://www.youtube.com/watch?v=xDh4CMZVzvg
 - https://www.amazon.com/gp/search?index=books&linkCode=qs&keywords=9781447125020
+- [Artist Trevor Paglen's Invisible Images of Surveillance](https://www.youtube.com/watch?v=ijVTdSoZEC4)
 
 3D objects and textures
 https://www.youtube.com/watch?v=8Bhq6BTUPv0
